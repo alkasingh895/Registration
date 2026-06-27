@@ -1,0 +1,4 @@
+- [ ] Check why dev server returns 404 (index.html / Vite root)
+- [ ] Fix project so `npm run dev` loads correctly at http://localhost:5173/
+- [ ] Ensure Login page renders (minor fixes only if required for runtime)
+- [ ] Run lint/build to confirm no errors
